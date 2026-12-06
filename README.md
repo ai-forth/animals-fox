@@ -4,6 +4,13 @@
   <img src="animals-fox.png" alt="FOX, the animal-robot character" width="420">
 </p>
 
+> *An imagined origin story:* FOX began as a sketch of a small companion that
+> could make its own way through the woods—curious, sturdy, and a little
+> mischievous. The first question was not what it should say, but how it would
+> move: two motors, a dependable power rail, and enough room for the next good
+> idea. This repository keeps those first practical steps together, from the
+> breadboard wiring to the boards that might one day give FOX a path of its own.
+
 This repository is the hardware-design workspace for the FOX animal/robot build. It
 currently captures the power and motor-control work needed to turn the early
 prototype into a reproducible electronics design.
