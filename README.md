@@ -18,7 +18,7 @@ prototype into a reproducible electronics design.
 > **Status:** early design archive. The files are useful references and starting
 > points, but this is not yet a production-ready, fully integrated board release.
 
-## What's here
+## What's in here
 
 | Area | Contents |
 | --- | --- |
