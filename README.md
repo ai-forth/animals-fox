@@ -1,5 +1,9 @@
 # Animals — FOX hardware
 
+<p align="center">
+  <img src="animals-fox.png" alt="FOX, the animal-robot character" width="420">
+</p>
+
 This repository is the hardware-design workspace for the FOX animal/robot build. It
 currently captures the power and motor-control work needed to turn the early
 prototype into a reproducible electronics design.
