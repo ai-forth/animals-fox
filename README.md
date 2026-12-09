@@ -51,6 +51,18 @@ Before ordering hardware, independently review the schematic/layout, component
 ratings, connector pinouts, motor supply range, and thermal behavior. No BOM,
 Gerbers, firmware, or validated assembly/test procedure is included yet.
 
+## KiCad, FreeCAD, and manufacturing direction
+
+The next maintained design sources belong in [`kicad/`](kicad/) for electronics
+and [`freecad/`](freecad/) for mechanics. The current EAGLE files remain
+migration evidence; they are not the source for a new production release once a
+reviewed KiCad design exists.
+
+[`MANUFACTURING.md`](MANUFACTURING.md) defines the gated route from design
+recovery through EVT, DVT, and a traceable pilot build with a China-based
+fabrication partner. It also establishes the safety boundary between a
+conversational companion runtime and the dedicated embedded motor controller.
+
 ## Repository notes
 
 The motor-driver files are named after Adafruit's TB6612 board and include
